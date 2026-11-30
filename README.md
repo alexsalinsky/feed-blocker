@@ -1,6 +1,6 @@
 # Feed Blocker
 
-A small Chrome extension that cuts the feeds out of Reddit, Instagram, YouTube and Facebook, while messages, search and the things you open on purpose keep working.
+A small Chrome extension that cuts the feeds out of Reddit, Instagram, YouTube, Facebook and LinkedIn, while messages, search and the things you open on purpose keep working.
 
 Demo: https://alexsalinsky.github.io/build-room-visuals/reddit-feed-blocker/demo.html
 
@@ -12,6 +12,7 @@ Demo: https://alexsalinsky.github.io/build-room-visuals/reddit-feed-blocker/demo
 | Instagram | Home feed, Explore and Reels: three guided breaths, then catch a "Show the feed" button that runs from your mouse five times | Messages, notifications, profiles, single posts and reels |
 | YouTube | Home page and Subscriptions get the same breathe-and-chase gate, and the left sidebar is gone. Shorts always get the bouncer. Videos play with no "up next" column, no end-screen suggestions, and autoplay off | Search, any video link |
 | Facebook | Feed, stories, reels, Watch and the groups feed always go to Messages | Messages, Marketplace, groups, profiles, events |
+| LinkedIn | The home feed goes to the bouncer page | Messages, notifications, profiles, jobs, search, and single posts people send you |
 
 The bouncer page suggests a few slow breaths with a breathing circle, or a glass of water.
 
