@@ -46,21 +46,5 @@
         "main_frame"
       ]
     }
-  },
-  {
-    "id": 4,
-    "priority": 1,
-    "action": {
-      "type": "redirect",
-      "redirect": {
-        "extensionPath": "/blocked.html?site=linkedin"
-      }
-    },
-    "condition": {
-      "regexFilter": "^https?://([a-z0-9-]+\\.)?linkedin\\.com/feed/?([?#].*)?$",
-      "resourceTypes": [
-        "main_frame"
-      ]
-    }
   }
 ]

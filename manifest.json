@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Feed Blocker",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Blocks or gates the feeds on Reddit, Instagram, YouTube, Facebook and LinkedIn. Messages, search and things you open on purpose still work.",
   "icons": {
     "16": "icons/icon16.png",
@@ -93,8 +93,7 @@
       ],
       "matches": [
         "*://*.reddit.com/*",
-        "*://*.youtube.com/*",
-        "*://*.linkedin.com/*"
+        "*://*.youtube.com/*"
       ]
     }
   ]
